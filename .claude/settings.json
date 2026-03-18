@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.specify/scripts/bash/check-prerequisites.sh --json --paths-only)",
+      "Bash(.specify/scripts/bash/setup-plan.sh --json)",
+      "WebFetch(domain:python-docx.readthedocs.io)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:stackoverflow.com)",
+      "WebFetch(domain:typer.tiangolo.com)",
+      "WebFetch(domain:lxml.de)",
+      "WebFetch(domain:py-filelock.readthedocs.io)",
+      "WebFetch(domain:docs.microsoft.com)",
+      "WebFetch(domain:ecma-international.org)",
+      "Bash(.specify/scripts/bash/update-agent-context.sh claude:*)",
+      "Read(//Users/zhou/**)",
+      "Bash(.specify/scripts/bash/check-prerequisites.sh --json)"
+    ],
+    "additionalDirectories": [
+      "/Users/zhou/specs/001-docctl-mvp",
+      "/Users/zhou"
+    ]
+  }
+}
